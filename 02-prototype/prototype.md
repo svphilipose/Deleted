@@ -4,7 +4,8 @@
 
 ## Prototype link
 
-_The public share URL from your build tool._
+_The public share URL from your build tool.
+https://claude.ai/artifact/2uWy6p4y855JNqa9neGFEX
 
 _____
 
